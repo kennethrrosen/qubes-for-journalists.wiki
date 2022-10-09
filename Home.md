@@ -16,10 +16,13 @@ This is a work in progress
 
  - [4.1 Implement & Update Workflow](https://github.com/kennethrrosen/journoQUBES/wiki/4.1-Implement-&-Update-Workflow)
 
+#### 🟦 Harden
+ - [5.1 Harden (Optional)](https://github.com/kennethrrosen/journoQUBES/wiki/5.1-Harden-(Optional))
+
 #### 🟦 Additional Resources
 
  - [6.1 Additional Resources](https://github.com/kennethrrosen/journoQUBES/wiki/6.1-Additional-Resources)
 
-#### 🟦 ADVANCED
+#### 🟦 References
 
-  [References](https://github.com/kennethrrosen/journoQUBES/wiki/References)
+ - [References](https://github.com/kennethrrosen/journoQUBES/wiki/References)
