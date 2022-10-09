@@ -12,9 +12,9 @@ This is a work in progress
 
  - [3.1 Threat Models](https://github.com/kennethrrosen/journoQUBES/wiki/3.1-Threat-Models)
 
-#### 🟦 Implement & Update Workflow
+#### 🟦 Implement
 
- - [4.1 Implement & Update Workflow](https://github.com/kennethrrosen/journoQUBES/wiki/4.1-Implement-&-Update-Workflow)
+ - [4.1 Implement](https://github.com/kennethrrosen/journoQUBES/wiki/4.1-Implement-&-Update-Workflow)
 
 #### 🟦 Harden
  - [5.1 Harden (Optional)](https://github.com/kennethrrosen/journoQUBES/wiki/5.1-Harden-(Optional))
