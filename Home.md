@@ -1,30 +1,25 @@
-This is a work in progrss
+This is a work in progress
 
-🟦 DECIDE
+🟦 Getting Started
 
- [1.1 Extensions](TK)
-        TK
+ [1.1 Getting Started](https://github.com/kennethrrosen/journoQUBES/wiki/1.1-Getting-Started)
 
-🟦 BASICS
+🟦 Hardware & Software
 
-  [2.1 Extensions](TK)
-        TK
+  [2.1 Hardware & Software](https://github.com/kennethrrosen/journoQUBES/wiki/2.1-Hardware-&-Software)
 
-🟦 HARDEN
+🟦 Threat Models
 
-   * [3.1 Extensions](TK)TK
+  [3.1 Threat Models](https://github.com/kennethrrosen/journoQUBES/wiki/3.1-Threat-Models)
 
-🟦 HARDEN
+🟦 Implement & Update Workflow
 
-  [4.1 Extensions](TK)
-        TK
+  [4.1 Implement & Update Workflow](https://github.com/kennethrrosen/journoQUBES/wiki/4.1-Implement-&-Update-Workflow)
 
-🟦 ADVANCED
+🟦 Additional Resources
 
-  [5.1 Extensions](TK)
-        TK
+  [6.1 Additional Resources](https://github.com/kennethrrosen/journoQUBES/wiki/6.1-Additional-Resources)
 
 🟦 ADVANCED
 
-  [6.1 Extensions](TK)
-        TK
+  [References](https://github.com/kennethrrosen/journoQUBES/wiki/References)
